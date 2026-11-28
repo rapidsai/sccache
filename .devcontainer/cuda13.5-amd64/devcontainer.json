@@ -17,7 +17,7 @@
   "runArgs": [
     "--rm",
     "--name",
-    "${localEnv:USER:anon}-${localWorkspaceFolderBasename}-cuda13.4-amd64",
+    "${localEnv:USER:anon}-${localWorkspaceFolderBasename}-cuda13.5-amd64",
     "--network",
     "host",
     "--platform",
@@ -69,7 +69,7 @@
       "version": "23"
     },
     "ghcr.io/rapidsai/devcontainers/features/cuda:latest": {
-      "version": "13.4",
+      "version": "13.5",
       "installCompilers": "true",
       "installProfilers": "false",
       "installCTKLibraries": "false",
