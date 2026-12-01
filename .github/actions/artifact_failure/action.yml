@@ -24,7 +24,7 @@ runs:
             --exclude='bins' \
             --exclude='.git' \
             --exclude='*.profraw' \
-            -czvf 'target/failure-${INPUTS_NAME}.tar.gz' .
+            -czvf "target/failure-${INPUTS_NAME}.tar.gz" .
       env:
         INPUTS_NAME: ${{ inputs.name }}
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
